@@ -172,7 +172,7 @@ Try these extra mini-games right here in the README. Open a challenge, play in y
 <details>
 <summary>🔤 GAME 07 · Word Scramble — Decode the tech word</summary>
 
-Unscramble this: **ROPTYHN**
+Unscramble this: **NOPYHT**
 
 Hint: A popular programming language.
 
