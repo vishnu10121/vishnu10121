@@ -1,63 +1,126 @@
-<!-- PROFILE README — VISHNU RAJ -->
+<!--
+  VISHNU RAJ — GitHub Profile README
+  Built with GitHub-safe Markdown + HTML.
+  GitHub sanitizes custom CSS and does not execute JavaScript in README files.
+-->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3B0758,45:8B1FA9,100:D946EF&height=210&section=header&text=HELLO%20WORLD&fontSize=58&fontColor=FFFFFF&fontAlignY=43&desc=WELCOME%20TO%20MY%20PROFILE&descSize=17&descAlignY=68&animation=fadeIn" width="100%" alt="Hello world — Vishnu Raj" />
+<a href="https://github.com/vishnu10121">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,45:4F46E5,100:06B6D4&height=230&section=header&text=VISHNU%20RAJ&fontSize=62&fontColor=FFFFFF&fontAlignY=38&desc=DATA%20SCIENCE%20%7C%20ARTIFICIAL%20INTELLIGENCE%20%7C%20SOFTWARE&descSize=15&descAlignY=60&animation=fadeIn" width="100%" alt="Vishnu Raj — Data Science, AI and Software" />
+</a>
 
-<a href="https://github.com/vishnu10121"><img src="https://github.com/vishnu10121.png" width="112" alt="Vishnu Raj GitHub avatar" /></a>
+<a href="https://github.com/vishnu10121">
+  <img src="https://github.com/vishnu10121.png" width="118" height="118" alt="Vishnu Raj profile avatar" />
+</a>
 
-# Hi, I'm Vishnu Raj 👋
+# Vishnu Raj
 
-### Computer Science Engineering Student | Data Science & AI | Full-Stack Developer
+**Computer Science Engineering Student · Aspiring Data Scientist & AI Engineer**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1000&color=C66BFF&center=true&vCenter=true&width=650&lines=I+build+useful+software+with+AI+%26+data.;Turning+ideas+into+working+projects.;Exploring+Machine+Learning%2C+NLP+%26+Full+Stack." alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&pause=1100&color=67E8F9&center=true&vCenter=true&width=720&height=36&lines=Building+practical+AI-powered+products.;From+raw+data+to+useful+decisions.;Learning%2C+building%2C+testing%2C+improving." alt="Intro typing animation" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vishnu-raj-925132283/)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vishnuraj.40132@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-8B1FA9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vishnuportfolio40132.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/vishnu10121)
+<a href="#about">ABOUT</a> &nbsp;·&nbsp;
+<a href="#toolkit">TOOLKIT</a> &nbsp;·&nbsp;
+<a href="#featured-work">PROJECTS</a> &nbsp;·&nbsp;
+<a href="#experience">EXPERIENCE</a> &nbsp;·&nbsp;
+<a href="#github-analytics">GITHUB</a> &nbsp;·&nbsp;
+<a href="#connect">CONTACT</a>
+
+<br/>
+
+<a href="https://www.linkedin.com/in/vishnu-raj-925132283/"><img src="https://img.shields.io/badge/LinkedIn-Let's_connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:vishnuraj.40132@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://vishnuportfolio40132.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-6366F1?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 
 </div>
 
 ---
 
-## ✨ I'M VISHNU!
+<a id="about"></a>
 
-I'm a Computer Science Engineering student at **Lovely Professional University**, interested in building practical products at the intersection of **Data Science, Artificial Intelligence, and Software Development**.
+## 01 / About
 
-I enjoy taking a problem from an initial idea to a working solution — exploring the data, designing the workflow, building the application, and improving it through feedback.
+I'm a Computer Science Engineering student at **Lovely Professional University**, interested in building useful software at the intersection of **Data Science, Artificial Intelligence, and full-stack development**.
 
-- 🔭 Currently building and improving AI-powered applications.
-- 🧠 Interested in Machine Learning, NLP, LLM applications, and analytics.
-- 💻 Comfortable working across Python, Java, C++, JavaScript, and web technologies.
-- 🤝 Open to internships, entry-level opportunities, and collaborative projects.
+I like working across the development process: understanding a problem, exploring data, designing a solution, building the application, and improving it through testing and feedback.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**What I work with**
+
+- Python and data analysis
+- Machine learning and model evaluation
+- NLP and LLM-powered applications
+- Backend APIs and web development
+
+</td>
+<td width="50%" valign="top">
+
+**What I'm working toward**
+
+- Stronger ML and deep-learning foundations
+- Reliable AI applications and deployment
+- Better software engineering practices
+- Collaborative, real-world product development
+
+</td>
+</tr>
+</table>
+
+**Currently open to:** internships, fresher opportunities, and meaningful collaborations in Data Science, AI/ML, QA, and software development.
 
 ---
 
-## 🧰 TECH STACK
+<a id="toolkit"></a>
+
+## 02 / Technical Toolkit
 
 <div align="center">
 
-**Languages**
+**Programming**
 
 <img src="https://skillicons.dev/icons?i=python,java,cpp,c,js,html,css&theme=dark" alt="Programming languages" />
 
-**Frameworks, Data & Tools**
+**Frameworks, databases & developer tools**
 
 <img src="https://skillicons.dev/icons?i=react,nodejs,fastapi,mongodb,mysql,git,github,figma,vscode&theme=dark" alt="Frameworks and tools" />
 
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white" />
+**Data & AI**
+
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" alt="LangChain"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
 
 </div>
 
+<details>
+<summary><strong>View toolkit by category</strong></summary>
+
+| Category | Technologies |
+|:--|:--|
+| Languages | Python, Java, C++, C, JavaScript, SQL |
+| Frontend | HTML, CSS, JavaScript, React |
+| Backend | FastAPI, Node.js, Express.js, REST APIs |
+| Data | Pandas, NumPy, Matplotlib, Seaborn, Power BI, Excel |
+| AI / ML | Scikit-learn, OpenCV, NLP, LLMs, RAG, LangChain |
+| Databases | MySQL, MongoDB, Firestore |
+| Tools | Git, GitHub, Figma, VS Code |
+
+</details>
+
 ---
 
-## 🚀 PROJECTS & BUILD LOG
+<a id="featured-work"></a>
 
-A selection of projects I've worked on:
+## 03 / Selected Projects
+
+A few things I've built, explored, or am actively developing.
 
 <table>
 <tr>
@@ -66,11 +129,11 @@ A selection of projects I've worked on:
 ### 🛡️ PhishGuard
 **Email & URL Threat Analyzer**
 
-Analyzes suspicious email content and URL patterns to help identify potential phishing threats.
+Analyzes email content and URL patterns to help identify potential phishing threats. Built with separate email and URL analysis workflows.
 
-**Stack:** Python · Machine Learning · HTML · CSS · JavaScript
+**Technologies:** Python · ML · HTML · CSS · JavaScript
 
-[View repository →](https://github.com/vishnu10121/phishguard-email-analyzer)
+<a href="https://github.com/vishnu10121/phishguard-email-analyzer">Repository →</a> · <a href="https://phishguard-email-analyzer.onrender.com/">Live demo →</a>
 
 </td>
 <td width="50%" valign="top">
@@ -78,11 +141,11 @@ Analyzes suspicious email content and URL patterns to help identify potential ph
 ### 🤖 CodeReview AI
 **AI-Powered Code Review**
 
-A code review platform combining static analysis, ML-based issue classification, and LLM-generated explanations.
+A code review platform combining static analysis, ML-based issue classification, and LLM-generated explanations to help developers inspect code.
 
-**Stack:** Python · FastAPI · React · MongoDB · Semgrep
+**Technologies:** Python · FastAPI · React · MongoDB · Semgrep
 
-[View repository →](https://github.com/vishnu10121/CodeReview)
+<a href="https://github.com/vishnu10121/CodeReview">Repository →</a>
 
 </td>
 </tr>
@@ -92,11 +155,11 @@ A code review platform combining static analysis, ML-based issue classification,
 ### ⏱️ QueueSense
 **Queue Waiting-Time Prediction**
 
-Predicts queue waiting time from queue and service-related features using machine learning models.
+Predicts queue waiting time using queue length, arrival rate, service rate, and machine-learning models.
 
-**Stack:** Python · Pandas · Scikit-learn · XGBoost · Streamlit
+**Technologies:** Python · Pandas · Scikit-learn · XGBoost · Streamlit
 
-[View repository →](https://github.com/vishnu10121/QueueSense)
+<a href="https://github.com/vishnu10121/QueueSense">Repository →</a>
 
 </td>
 <td width="50%" valign="top">
@@ -106,9 +169,9 @@ Predicts queue waiting time from queue and service-related features using machin
 
 A career support application with resume analysis, interview preparation, AI coaching, and progress tracking.
 
-**Stack:** FastAPI · Python · JavaScript · AI APIs
+**Technologies:** Python · FastAPI · JWT · Google OAuth · AI APIs
 
-[View repository →](https://github.com/vishnu10121/AI_CAREER_COPILOT)
+<a href="https://github.com/vishnu10121/AI_CAREER_COPILOT">Repository →</a> · <a href="https://ai-career-copilot-m5j2.onrender.com/">Live demo →</a>
 
 </td>
 </tr>
@@ -120,21 +183,71 @@ A career support application with resume analysis, interview preparation, AI coa
 
 An ongoing project exploring interview feedback through speech, language, and visual signals.
 
-**Stack:** Python · NLP · LLMs · Computer Vision
+**Technologies:** Python · NLP · LLMs · Computer Vision
 
-[View repository →](https://github.com/vishnu10121/shadow-coach)
+<a href="https://github.com/vishnu10121/shadow-coach">Repository →</a>
 
 </td>
 <td width="50%" valign="top">
 
-### 📊 FINEXUS
+### 💹 FINEXUS
 **Financial Research Dashboard**
 
-A finance-focused project for exploring company information, market context, and investment insights.
+A finance-focused application for exploring company information, market context, and investment insights.
 
-**Stack:** TypeScript · Web Technologies
+**Technologies:** TypeScript · Web Technologies
 
-[View repository →](https://github.com/vishnu10121/FINEXUS)
+<a href="https://github.com/vishnu10121/FINEXUS">Repository →</a>
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><strong>Explore more repositories</strong></summary>
+
+- [Urban Pollution Predictor](https://github.com/vishnu10121/urban-pollution-predictor-ML)
+- [Cryptocurrency Price Prediction](https://github.com/vishnu10121/Cryptocurrency-Price-Prediction)
+- [Flight Data Analysis](https://github.com/vishnu10121/flightdata-Analysis)
+- [Bank Loan Dashboard](https://github.com/vishnu10121/Bank-Loan-Dashboard-Project-)
+- [Scholarship Eligibility Prediction](https://github.com/vishnu10121/scholarship-eligibility-prediction)
+- [Personal Portfolio](https://github.com/vishnu10121/Portfolio)
+
+<a href="https://github.com/vishnu10121?tab=repositories">Browse all repositories →</a>
+
+</details>
+
+---
+
+<a id="experience"></a>
+
+## 04 / Experience & Education
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Software Development Intern**
+
+UX Bounty · Remote
+
+*June 2025 – September 2025*
+
+- Contributed to an enterprise ticketing module for Apollo Tyres.
+- Worked with Flutter, Firebase/Firestore, and Figma.
+- Collaborated on workflow improvements and UI consistency.
+
+</td>
+<td width="50%" valign="top">
+
+**B.Tech — Computer Science & Engineering**
+
+Lovely Professional University
+
+*Expected graduation: 2027*
+
+- Focus areas: software engineering, data science, and AI.
+- Building practical projects alongside academic learning.
 
 </td>
 </tr>
@@ -142,66 +255,81 @@ A finance-focused project for exploring company information, market context, and
 
 ---
 
-## 📊 GITHUB DASHBOARD
+## 05 / Location
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vishnu10121&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=vishnu10121&theme=midnight-purple&hide_border=true" alt="GitHub contribution streak" />
+**India · Open to opportunities across India and beyond**
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishnu10121&layout=compact&theme=midnight-purple&hide_border=true" alt="Most used languages" />
-<img width="49%" src="https://github-profile-trophy.vercel.app/?username=vishnu10121&theme=discord&no-frame=true&no-bg=true&column=3&margin-w=8" alt="GitHub trophies" />
+<a href="https://www.openstreetmap.org/#map=5/22.5/79.0">
+  <img src="https://staticmap.openstreetmap.de/staticmap.php?center=22.5,79.0&zoom=4&size=900x390&maptype=mapnik" width="100%" alt="OpenStreetMap view of India" />
+</a>
 
-</div>
-
-### Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vishnu10121&bg_color=0d1117&color=d8b4fe&line=a855f7&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
+<sub>Map image from OpenStreetMap. Select the map to explore it interactively. This is a country-level view, not a personal live-location tracker.</sub>
 
 </div>
 
 ---
 
-## 🗺️ MY MAP
-
-<div align="center">
-
-**Based in India · Open to opportunities worldwide**
-
-<img src="https://staticmap.openstreetmap.de/staticmap.php?center=22.5,79.0&zoom=4&size=800x360&maptype=mapnik" width="100%" alt="Map of India using OpenStreetMap" />
-
-<sub>Map view centered on India. It does not show a personal or precise location.</sub>
-
-</div>
-
----
-
-## 🎯 CURRENT FOCUS
+## 06 / Current Focus
 
 - Strengthening Data Structures & Algorithms and problem-solving.
 - Building reliable ML and LLM-powered applications.
-- Improving backend development, APIs, and deployment skills.
+- Improving backend engineering, APIs, testing, and deployment.
 - Learning through projects, code reviews, and collaboration.
 
 ---
 
-## 🤝 LET'S CONNECT
+<a id="github-analytics"></a>
+
+## 07 / GitHub Analytics
 
 <div align="center">
 
-I'm always happy to connect with developers, recruiters, and people building interesting things.
+<a href="https://github.com/vishnu10121">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=vishnu10121&show_icons=true&theme=transparent&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub profile statistics" />
+</a>
+<a href="https://github.com/vishnu10121">
+  <img height="170" src="https://streak-stats.demolab.com?user=vishnu10121&theme=transparent&hide_border=true" alt="GitHub contribution streak" />
+</a>
 
-[![LinkedIn](https://img.shields.io/badge/Let's_connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vishnu-raj-925132283/)
-[![Email](https://img.shields.io/badge/Send_me_an_email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vishnuraj.40132@gmail.com)
+<a href="https://github.com/vishnu10121">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishnu10121&layout=compact&theme=transparent&hide_border=true" alt="Most used programming languages" />
+</a>
 
-<img src="https://komarev.com/ghpvc/?username=vishnu10121&label=PROFILE%20VIEWS&color=8B1FA9&style=for-the-badge" alt="Profile views" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=vishnu10121&bg_color=0d1117&color=93c5fd&line=8b5cf6&point=67e8f9&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
 
-<br/>
+</div>
 
-*“Build with curiosity. Learn by doing. Improve with every iteration.”*
+<details>
+<summary><strong>GitHub profile links</strong></summary>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B0758,50:8B1FA9,100:D946EF&height=120&section=footer" width="100%" alt="Purple footer" />
+- [Repositories](https://github.com/vishnu10121?tab=repositories)
+- [Contribution activity](https://github.com/vishnu10121?tab=overview)
+- [Pinned projects](https://github.com/vishnu10121?tab=repositories)
+
+</details>
+
+---
+
+<a id="connect"></a>
+
+## 08 / Let's Connect
+
+<div align="center">
+
+I'm always glad to connect with developers, recruiters, and people building useful products.
+
+<a href="https://www.linkedin.com/in/vishnu-raj-925132283/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
+<a href="mailto:vishnuraj.40132@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Vishnu"/></a>
+<a href="https://vishnuportfolio40132.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-View_site-6366F1?style=for-the-badge&logo=vercel&logoColor=white" alt="View portfolio"/></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=vishnu10121&label=PROFILE%20VIEWS&color=6366F1&style=flat-square" alt="Profile views"/>
+
+**“Build with curiosity. Learn by doing. Improve with every iteration.”**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:4F46E5,100:06B6D4&height=125&section=footer" width="100%" alt="Footer"/>
 
 </div>
