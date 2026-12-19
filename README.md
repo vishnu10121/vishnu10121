@@ -48,6 +48,110 @@ I'm a Computer Science Engineering student interested in **Artificial Intelligen
 | [QueueSense](https://github.com/vishnu10121/QueueSense) | Predicts queue waiting time from arrival and service signals. | Python, Scikit-learn, XGBoost |
 | [AI Career Co-Pilot](https://github.com/vishnu10121/AI_CAREER_COPILOT) | Resume analysis, interview preparation and AI career coaching. | FastAPI, JWT, Google OAuth |
 
+## 🎮 DEV ARCADE — Mini Games
+
+> Quick brain breaks for developers. Pick a challenge, lock in your answer, then reveal the solution.
+
+<details>
+<summary>🧩 LEVEL 01 · Output Detective — What does Python print?</summary>
+
+```python
+x = [10, 20]
+y = x
+y.append(30)
+print(x)
+```
+
+<details>
+<summary>Reveal solution</summary>
+
+**Answer:** `[10, 20, 30]`
+
+Both `x` and `y` point to the same list object. Mutating it through `y` is visible through `x`.
+
+</details>
+</details>
+
+<details>
+<summary>⚡ LEVEL 02 · Complexity Clash — Choose the best answer</summary>
+
+What is the time complexity of binary search on a sorted array?
+
+- A. `O(n)`
+- B. `O(log n)`
+- C. `O(n²)`
+- D. `O(1)`
+
+<details>
+<summary>Reveal solution</summary>
+
+**Answer: B — `O(log n)`**. Each comparison cuts the remaining search range roughly in half.
+
+</details>
+</details>
+
+<details>
+<summary>🐞 LEVEL 03 · Bug Hunter — Spot the issue</summary>
+
+```python
+items = ["AI", "ML", "Code"]
+for i in range(len(items) + 1):
+    print(items[i])
+```
+
+Why does this crash?
+
+<details>
+<summary>Reveal solution</summary>
+
+The loop goes one index too far. Valid indices end at `len(items) - 1`.
+
+```python
+for item in items:
+    print(item)
+```
+
+</details>
+</details>
+
+<details>
+<summary>🔐 LEVEL 04 · Logic Lock — Crack the combination count</summary>
+
+A 3-digit code uses digits 0–9. Repeated digits are allowed. How many possible codes exist?
+
+<details>
+<summary>Reveal solution</summary>
+
+**1,000 combinations** — ten choices for each of three positions: `10 × 10 × 10`.
+
+</details>
+</details>
+
+<details>
+<summary>🧠 LEVEL 05 · AI Guess — Which one is supervised learning?</summary>
+
+- A. K-Means clustering
+- B. Linear Regression
+- C. PCA
+- D. Apriori
+
+<details>
+<summary>Reveal solution</summary>
+
+**Answer: B — Linear Regression.** It learns from labeled input-output examples.
+
+</details>
+</details>
+
+<div align="center">
+
+**Your score:** Count how many you solved before opening the answers.  
+*Challenge a friend and compare scores!*
+
+</div>
+
+---
+
 ## 💼 Experience
 
 **Software Development Intern — UX Bounty** · Remote  
@@ -62,7 +166,6 @@ Contributed to an enterprise ticketing module for Apollo Tyres, working with Flu
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=vishnu10121&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1020" alt="GitHub stats"/>
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishnu10121&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1020" alt="Top languages"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vishnu10121&bg_color=0B1020&color=BAE6FD&line=8B5CF6&point=22D3EE&area=true&hide_border=true" width="100%" alt="GitHub contribution activity"/>
 
 </div>
 
