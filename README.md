@@ -152,6 +152,97 @@ A 3-digit code uses digits 0–9. Repeated digits are allowed. How many possible
 
 ---
 
+## 🕹️ MORE ARCADE GAMES
+
+Try these extra mini-games right here in the README. Open a challenge, play in your head, and reveal the solution.
+
+<details>
+<summary>🎯 GAME 06 · Number Mind — Find the missing number</summary>
+
+**2, 6, 12, 20, 30, ?**
+
+<details>
+<summary>Reveal answer</summary>
+
+**42** — the pattern is n × (n+1): 1×2, 2×3, 3×4, 4×5, 5×6, then 6×7.
+
+</details>
+</details>
+
+<details>
+<summary>🔤 GAME 07 · Word Scramble — Decode the tech word</summary>
+
+Unscramble this: **ROPTYHN**
+
+Hint: A popular programming language.
+
+<details>
+<summary>Reveal answer</summary>
+
+**PYTHON** 🐍
+
+</details>
+</details>
+
+<details>
+<summary>🧭 GAME 08 · Mini Maze — Find the route</summary>
+
+Move from **S** to **E**. You can move only up, down, left or right. # is blocked.
+
+    S . # .
+    # . # .
+    . . . E
+
+<details>
+<summary>Reveal route</summary>
+
+Right → Down → Down → Right → Right.
+
+</details>
+</details>
+
+<details>
+<summary>🧪 GAME 09 · SQL Detective — Predict the result</summary>
+
+Table Scores:
+
+| name | score |
+|---|---:|
+| Ana | 80 |
+| Ben | 95 |
+| Cy | 80 |
+
+What does this query return?
+
+    SELECT COUNT(DISTINCT score) FROM Scores;
+
+<details>
+<summary>Reveal answer</summary>
+
+**2** — the distinct scores are 80 and 95.
+
+</details>
+</details>
+
+<details>
+<summary>⚔️ GAME 10 · True or False — Quick-fire round</summary>
+
+1. A stack follows FIFO.
+2. Python dictionaries store key-value pairs.
+3. HTTP 404 means Not Found.
+
+<details>
+<summary>Reveal answers</summary>
+
+1. **False** — a stack follows LIFO.
+2. **True**
+3. **True**
+
+</details>
+</details>
+
+---
+
 ## 💼 Experience
 
 **Software Development Intern — UX Bounty** · Remote  
