@@ -1,218 +1,207 @@
-<!-- ═══════════════ BOOT SEQUENCE ═══════════════ -->
+<!-- PROFILE README — VISHNU RAJ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:6C63FF,100:00E5FF&height=240&section=header&text=VISHNU%20RAJ&fontSize=68&fontColor=FFFFFF&fontAlignY=40&desc=DATA%20%26%20AI%20ENGINEER%20%E2%80%A2%20v1.0%20%E2%80%A2%20NEURAL%20INTERFACE&descSize=17&descAlignY=62&animation=fadeIn" width="100%" alt="Vishnu Raj header" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3B0758,45:8B1FA9,100:D946EF&height=210&section=header&text=HELLO%20WORLD&fontSize=58&fontColor=FFFFFF&fontAlignY=43&desc=WELCOME%20TO%20MY%20PROFILE&descSize=17&descAlignY=68&animation=fadeIn" width="100%" alt="Hello world — Vishnu Raj" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=00E5FF&center=true&vCenter=true&width=760&height=44&lines=%3E+initializing+vishnu_raj.v1...;%3E+loading+modules%3A+Python+%7C+ML+%7C+NLP+%7C+CV;%3E+turning+raw+data+into+decisions;%3E+building+AI+that+understands+humans;%3E+status%3A+open+to+collaboration+%E2%9C%85" alt="Typing SVG" />
+<a href="https://github.com/vishnu10121"><img src="https://github.com/vishnu10121.png" width="112" alt="Vishnu Raj GitHub avatar" /></a>
+
+# Hi, I'm Vishnu Raj 👋
+
+### Computer Science Engineering Student | Data Science & AI | Full-Stack Developer
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1000&color=C66BFF&center=true&vCenter=true&width=650&lines=I+build+useful+software+with+AI+%26+data.;Turning+ideas+into+working+projects.;Exploring+Machine+Learning%2C+NLP+%26+Full+Stack." alt="Typing intro" />
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vishnu-raj-925132283/)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vishnuraj.40132@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-8B1FA9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vishnuportfolio40132.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/vishnu10121)
+
+</div>
+
+---
+
+## ✨ I'M VISHNU!
+
+I'm a Computer Science Engineering student at **Lovely Professional University**, interested in building practical products at the intersection of **Data Science, Artificial Intelligence, and Software Development**.
+
+I enjoy taking a problem from an initial idea to a working solution — exploring the data, designing the workflow, building the application, and improving it through feedback.
+
+- 🔭 Currently building and improving AI-powered applications.
+- 🧠 Interested in Machine Learning, NLP, LLM applications, and analytics.
+- 💻 Comfortable working across Python, Java, C++, JavaScript, and web technologies.
+- 🤝 Open to internships, entry-level opportunities, and collaborative projects.
+
+---
+
+## 🧰 TECH STACK
+
+<div align="center">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=python,java,cpp,c,js,html,css&theme=dark" alt="Programming languages" />
+
+**Frameworks, Data & Tools**
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,fastapi,mongodb,mysql,git,github,figma,vscode&theme=dark" alt="Frameworks and tools" />
+
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white" />
+
+</div>
+
+---
+
+## 🚀 PROJECTS & BUILD LOG
+
+A selection of projects I've worked on:
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🛡️ PhishGuard
+**Email & URL Threat Analyzer**
+
+Analyzes suspicious email content and URL patterns to help identify potential phishing threats.
+
+**Stack:** Python · Machine Learning · HTML · CSS · JavaScript
+
+[View repository →](https://github.com/vishnu10121/phishguard-email-analyzer)
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 CodeReview AI
+**AI-Powered Code Review**
+
+A code review platform combining static analysis, ML-based issue classification, and LLM-generated explanations.
+
+**Stack:** Python · FastAPI · React · MongoDB · Semgrep
+
+[View repository →](https://github.com/vishnu10121/CodeReview)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ⏱️ QueueSense
+**Queue Waiting-Time Prediction**
+
+Predicts queue waiting time from queue and service-related features using machine learning models.
+
+**Stack:** Python · Pandas · Scikit-learn · XGBoost · Streamlit
+
+[View repository →](https://github.com/vishnu10121/QueueSense)
+
+</td>
+<td width="50%" valign="top">
+
+### 🧑‍💼 AI Career Co-Pilot
+**AI Career Assistance Platform**
+
+A career support application with resume analysis, interview preparation, AI coaching, and progress tracking.
+
+**Stack:** FastAPI · Python · JavaScript · AI APIs
+
+[View repository →](https://github.com/vishnu10121/AI_CAREER_COPILOT)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎤 AI Interview Shadow Coach
+**Interview Practice & Feedback**
+
+An ongoing project exploring interview feedback through speech, language, and visual signals.
+
+**Stack:** Python · NLP · LLMs · Computer Vision
+
+[View repository →](https://github.com/vishnu10121/shadow-coach)
+
+</td>
+<td width="50%" valign="top">
+
+### 📊 FINEXUS
+**Financial Research Dashboard**
+
+A finance-focused project for exploring company information, market context, and investment insights.
+
+**Stack:** TypeScript · Web Technologies
+
+[View repository →](https://github.com/vishnu10121/FINEXUS)
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📊 GITHUB DASHBOARD
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vishnu10121&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=vishnu10121&theme=midnight-purple&hide_border=true" alt="GitHub contribution streak" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishnu10121&layout=compact&theme=midnight-purple&hide_border=true" alt="Most used languages" />
+<img width="49%" src="https://github-profile-trophy.vercel.app/?username=vishnu10121&theme=discord&no-frame=true&no-bg=true&column=3&margin-w=8" alt="GitHub trophies" />
+
+</div>
+
+### Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=vishnu10121&bg_color=0d1117&color=d8b4fe&line=a855f7&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
+
+</div>
+
+---
+
+## 🗺️ MY MAP
+
+<div align="center">
+
+**Based in India · Open to opportunities worldwide**
+
+<img src="https://staticmap.openstreetmap.de/staticmap.php?center=22.5,79.0&zoom=4&size=800x360&maptype=mapnik" width="100%" alt="Map of India using OpenStreetMap" />
+
+<sub>Map view centered on India. It does not show a personal or precise location.</sub>
+
+</div>
+
+---
+
+## 🎯 CURRENT FOCUS
+
+- Strengthening Data Structures & Algorithms and problem-solving.
+- Building reliable ML and LLM-powered applications.
+- Improving backend development, APIs, and deployment skills.
+- Learning through projects, code reviews, and collaboration.
+
+---
+
+## 🤝 LET'S CONNECT
+
+<div align="center">
+
+I'm always happy to connect with developers, recruiters, and people building interesting things.
+
+[![LinkedIn](https://img.shields.io/badge/Let's_connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vishnu-raj-925132283/)
+[![Email](https://img.shields.io/badge/Send_me_an_email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vishnuraj.40132@gmail.com)
+
+<img src="https://komarev.com/ghpvc/?username=vishnu10121&label=PROFILE%20VIEWS&color=8B1FA9&style=for-the-badge" alt="Profile views" />
 
 <br/>
 
-![Model](https://img.shields.io/badge/MODEL-VISHNU--RAJ--v1.0-6C63FF?style=for-the-badge&labelColor=0D1117)
-![Type](https://img.shields.io/badge/TYPE-DATA_%26_AI_ENGINEER-00E5FF?style=for-the-badge&labelColor=0D1117)
-![Status](https://img.shields.io/badge/STATUS-ONLINE-39FF14?style=for-the-badge&labelColor=0D1117)
-![Mode](https://img.shields.io/badge/MODE-TRAINING-FF6B6B?style=for-the-badge&labelColor=0D1117)
+*“Build with curiosity. Learn by doing. Improve with every iteration.”*
 
-<a href="https://www.linkedin.com/in/vishnu-raj-925132283/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:vishnuraj.40132@gmail.com"><img src="https://img.shields.io/badge/Email-Message_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://vishnu10121.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-
-</div>
-
----
-
-## 🧠 MODEL CARD
-
-```yaml
-model: vishnu-raj-v1.0
-architecture:
-  base: Computer Science Engineering @ Lovely Professional University
-  type: Data Science & AI Engineer (fine-tuning in progress)
-  location: New Delhi, India
-  modalities: [Tabular Data, Text / NLP, Vision, Web]
-capabilities:
-  - Turn messy datasets into clear insight
-  - Build and evaluate ML models
-  - Ship full-stack AI products (Python backend + web UI)
-objective_function: "Turn raw data into decisions, one insight at a time."
-current_training: [Deep Learning, LLMs + RAG, AI Deployment]
-inference_mode: Open to Data Science & AI collaborations
-```
-
----
-
-## ⚙️ PIPELINE
-
-How I work on every problem:
-
-```mermaid
-flowchart LR
-    A[📥 Raw Data] --> B[🧹 Clean & Explore]
-    B --> C[🧬 Features]
-    C --> D[🤖 Model]
-    D --> E[📊 Evaluate]
-    E --> F[🚀 Deploy]
-    F --> G[💡 Insight]
-    E -. iterate .-> C
-```
-
----
-
-## 🎯 PRIMARY OBJECTIVE
-
-> **AI Interview Shadow Coach** — *a real-time coaching system that watches, listens and gives feedback the way a human interviewer would.*
-
-```text
-TRAINING PROGRESS  ▰▰▰▰▰▰▱▱▱▱  60%
-
- 👁️  Vision    →  facial expression & confidence analysis
- 🎙️  Speech    →  tone, pace & filler-word analysis
- 🧠  Language  →  NLP + LLM feedback on answers
- 📈  Insights  →  actionable improvement report
-```
-
-Related repos: [shadow-coach](https://github.com/vishnu10121/shadow-coach) · [interview-engine](https://github.com/vishnu10121/interview-engine) · [AI_CAREER_COPILOT](https://github.com/vishnu10121/AI_CAREER_COPILOT)
-
----
-
-## 🧬 TRAINING DATA (SKILLS)
-
-Self-assessed. Weights update as I ship more.
-
-```text
-🐍 Python             ████████████████░░░░  80%
-📊 Data Analysis      ████████████████░░░░  80%   Pandas · NumPy · Matplotlib · Seaborn
-📈 Power BI / Excel   ██████████████░░░░░░  70%
-🤖 Machine Learning   ██████████████░░░░░░  70%   scikit-learn · model evaluation
-💻 Java / C++ / C     ██████████████░░░░░░  70%
-🌐 Web (JS/HTML/CSS)  ████████████░░░░░░░░  60%
-🧠 Deep Learning      ███████████░░░░░░░░░  50%   TensorFlow · PyTorch      ← fine-tuning
-🦾 LLMs & RAG         ██████████░░░░░░░░░░  50%   prompt engineering        ← fine-tuning
-🚀 AI Deployment      ████████░░░░░░░░░░░░  40%                             ← next unlock
-```
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=py,java,js,ts,c,cpp,html,css,react,flask,git,github,figma,vscode&theme=dark" alt="Languages and tools" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-
-</div>
-
----
-
-## 🚀 INFERENCE LOG (FEATURED PROJECTS)
-
-<div align="center">
-
-<a href="https://github.com/vishnu10121/FINEXUS"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=vishnu10121&repo=FINEXUS&theme=tokyonight&hide_border=true&title_color=6C63FF&icon_color=00E5FF" /></a>
-<a href="https://github.com/vishnu10121/CodeReview"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=vishnu10121&repo=CodeReview&theme=tokyonight&hide_border=true&title_color=6C63FF&icon_color=00E5FF" /></a>
-<a href="https://github.com/vishnu10121/acdyon"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=vishnu10121&repo=acdyon&theme=tokyonight&hide_border=true&title_color=6C63FF&icon_color=00E5FF" /></a>
-<a href="https://github.com/vishnu10121/phishguard-email-analyzer"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=vishnu10121&repo=phishguard-email-analyzer&theme=tokyonight&hide_border=true&title_color=6C63FF&icon_color=00E5FF" /></a>
-<a href="https://github.com/vishnu10121/QueueSense"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=vishnu10121&repo=QueueSense&theme=tokyonight&hide_border=true&title_color=6C63FF&icon_color=00E5FF" /></a>
-<a href="https://github.com/vishnu10121/scholarship-eligibility-prediction"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=vishnu10121&repo=scholarship-eligibility-prediction&theme=tokyonight&hide_border=true&title_color=6C63FF&icon_color=00E5FF" /></a>
-
-</div>
-
-### 🗂️ Full Model Registry
-
-| Model | Domain | Stack | What it does |
-|:--|:--:|:--|:--|
-| 💹 **[FINEXUS](https://github.com/vishnu10121/FINEXUS)** | FinTech | TypeScript | Company name to investment view: live price, fundamentals, news, risks, bull vs bear thesis |
-| 🛡️ **[PhishGuard](https://github.com/vishnu10121/phishguard-email-analyzer)** | Security | CSS · JS | Email and URL threat analysis app |
-| 🔍 **[CodeReview](https://github.com/vishnu10121/CodeReview)** | Dev Tools | Python · ML · LLM | Checks GitHub code, classifies problems with ML, explains and suggests fixes with AI |
-| 🏗️ **[acdyon](https://github.com/vishnu10121/acdyon)** | EdTech | Frontend | AI system-design interview simulator with architecture visualization |
-| 🎤 **[interview-engine](https://github.com/vishnu10121/interview-engine)** | Career | Python | Coding rounds, AI mock interviews and resume feedback |
-| 🧭 **[AI_CAREER_COPILOT](https://github.com/vishnu10121/AI_CAREER_COPILOT)** | Career | HTML · AI | Mock interviews, AI coaching, resume optimization and growth tracking |
-| ⏱️ **[QueueSense](https://github.com/vishnu10121/QueueSense)** | ML | Jupyter · Python | Predicts queue wait time and congestion level (Low to Critical) |
-| 🎓 **[Scholarship Eligibility](https://github.com/vishnu10121/scholarship-eligibility-prediction)** | ML | Python · Streamlit | Decision-tree eligibility scoring with a student CSV dashboard |
-| 🌫️ **[Urban Pollution Predictor](https://github.com/vishnu10121/urban-pollution-predictor-ML)** | ML | Jupyter | Predicts urban pollution levels |
-| 🪙 **[Crypto Price Prediction](https://github.com/vishnu10121/Cryptocurrency-Price-Prediction)** | ML | Jupyter | Cryptocurrency price forecasting |
-| ✈️ **[Flight Data Analysis](https://github.com/vishnu10121/flightdata-Analysis)** | Analytics | Python · Seaborn | Delay trends and air-travel patterns |
-| 🏦 **[Bank Loan Dashboard](https://github.com/vishnu10121/Bank-Loan-Dashboard-Project-)** | Analytics | Excel | Loan approval and defaulter trend dashboard |
-| 🎮 **[Reach The Target](https://github.com/vishnu10121/reach-the-target-calculator-)** | Fun | CSS · JS | Number puzzle: hit the target with limited operations |
-| 🌐 **[Portfolio](https://github.com/vishnu10121/Portfolio)** | Web | HTML · CSS | My personal portfolio website |
-
----
-
-## 🔄 CURRENTLY FINE-TUNING
-
-<div align="center">
-
-![Advanced ML](https://img.shields.io/badge/Advanced_ML-in_progress-6C63FF?style=for-the-badge&labelColor=0D1117)
-![Deep Learning](https://img.shields.io/badge/Deep_Learning-in_progress-00E5FF?style=for-the-badge&labelColor=0D1117)
-![LLMs](https://img.shields.io/badge/LLMs_%2B_RAG-in_progress-FF6B6B?style=for-the-badge&labelColor=0D1117)
-![Deployment](https://img.shields.io/badge/AI_Deployment-in_progress-39FF14?style=for-the-badge&labelColor=0D1117)
-
-</div>
-
----
-
-## 🏅 UNLOCKED CAPABILITIES
-
-| | Capability | Unlocked by |
-|:--:|:--|:--|
-| 🧪 | **Data Wrangler** | Cleaned and analyzed messy real-world datasets |
-| 🔮 | **Model Whisperer** | Built and evaluated ML models for prediction |
-| 👁️ | **Vision Seeker** | Working with computer vision in a live system |
-| 🗣️ | **Language Tamer** | NLP and LLM-powered products |
-| 🎨 | **Full-Stack Crafter** | Design (Figma) plus code across the stack |
-| 🔒 | **Production Pilot** | *Locked. Learning AI deployment.* |
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=vishnu10121&theme=onedark&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" alt="Trophies" />
-
-</div>
-
----
-
-## 🤝 OPEN FOR COLLABORATION
-
-- 📊 Data Science & Analytics projects
-- 🤖 ML / NLP / LLM-powered products
-- 🌱 Beginner-friendly open-source data initiatives
-
-**Ask me about:** Pandas · NumPy · Matplotlib · Power BI · ML fundamentals · model evaluation · Python, Java, C++, JavaScript · learning data science by building projects.
-
----
-
-## 📡 TELEMETRY (LIVE STATS)
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=vishnu10121&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&title_color=6C63FF&icon_color=00E5FF" />
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=vishnu10121&theme=tokyonight&hide_border=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishnu10121&layout=compact&theme=tokyonight&hide_border=true&title_color=6C63FF" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vishnu10121&theme=tokyo-night&hide_border=true&color=00E5FF&line=6C63FF&point=FFFFFF" width="100%" />
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote" />
-
-```text
-╔════════════════════════════════════════════════╗
-║   "Turning data into decisions,                ║
-║    one insight at a time."            🚀       ║
-╚════════════════════════════════════════════════╝
-```
-
-<img src="https://komarev.com/ghpvc/?username=vishnu10121&label=INFERENCE%20REQUESTS&color=6C63FF&style=for-the-badge" />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:6C63FF,100:0D1117&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B0758,50:8B1FA9,100:D946EF&height=120&section=footer" width="100%" alt="Purple footer" />
 
 </div>
